@@ -73,7 +73,7 @@ Other `click` events are sent as event `click`.
 | Use events / automated events | GA4 events and enhanced measurement events, see above |
 | Collect Do Not Track page views | Reads the `DNT` header of the request: without this option, nothing is sent for visitors with Do Not Track |
 | Overwrite domain name | same |
-| Allow additional URL parameters | not available: the server-side API takes no query parameters |
+| Allow additional URL parameters | not available: the documented server-side API has no field for query parameters |
 | Ignore metrics | referrer, UTM codes, country, user agent, screen size, language. Session IDs, time on page, scrolled and viewport size are not available on the server anyway. |
 | Ignore pages | same, for page views: exact path or `*` as wildcard, case insensitive |
 | Enable Strict UTMs | same: without it, `source`, `medium` etc. without `utm_` prefix and `ref` count as well |
