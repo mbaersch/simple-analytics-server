@@ -1,5 +1,5 @@
 homepage: "https://github.com/mbaersch/simple-analytics-server"
 documentation: "https://github.com/mbaersch/simple-analytics-server#readme"
 versions:
-  - sha: 0000000000000000000000000000000000000000
+  - sha: 4a33777471ff787cd9a9a7a21b1415a931bc4fd2
     changeNotes: Initial release.
