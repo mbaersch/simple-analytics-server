@@ -12,6 +12,8 @@ events become automated events (downloads, outbound links, email and phone links
 
 This template is not affiliated with or supported by Simple Analytics.
 
+![Template Status](https://img.shields.io/badge/Community%20Template%20Gallery%20Status-submitted-orange) ![Repo Size](https://img.shields.io/github/repo-size/mbaersch/simple-analytics-server) ![License](https://img.shields.io/github/license/mbaersch/simple-analytics-server)
+
 ## Setup
 
 1. Import `template.tpl` in your server container under *Templates → Tag Templates → New → ⋮ → Import*.
