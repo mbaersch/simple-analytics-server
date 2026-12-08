@@ -19,7 +19,8 @@ ___INFO___
   ],
   "brand": {
     "id": "mbaersch",
-    "displayName": "mbaersch"
+    "displayName": "mbaersch",
+    "thumbnail": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABABAMAAABYR2ztAAAAMFBMVEX//////v7//P3/9PX/3eH/uMH/anz/W27/Umb/UWX/UGX/UGT/T2T/TGH/SV//RFsCqK6YAAAA2klEQVR42u3VMW7CMBTG8f97pNkqpQydGELaAyAKN+A6jNyFqRPHYGKsaMtcQWpxgMYLbNidEEOiN8GC4tH6yXp6n58ta+yltOA6IGnaDI7CBJ03KhN8OMa5AfbrjaTkRpGnz2+7SOmKDWKlt2tUyaVFjWCUxV8LyNzLzBs1rH6W77320hpZhMcputhbYW1daqf5JAcbxOrYPiBXGRztPgNKDmi/YXj/XAqE8gEIpdbB6FU9WTIRISaTywly/i8KgiO+wFeG5pQ1sPOdAey8DOG0kWENtGneAfgH83M18jp42hcAAAAASUVORK5CYII="
   },
   "description": "Unofficial Simple Analytics server tag: sends page views and events from GA4 and other clients, with settings like the Simple Analytics web tag (ignore pages, UTMs, metadata).",
   "containerContexts": [
@@ -1101,4 +1102,4 @@ setup: |-
 
 ___NOTES___
 
-Created on 08.12.2026, 00:19:38
+Created on 08.12.2026, 19:12:17
